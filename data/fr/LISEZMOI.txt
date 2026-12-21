@@ -1,0 +1,28 @@
+DATASET FRANCOPHONE, TEXTE HUMAIN CONTRE TEXTE GÉNÉRÉ PAR IA
+Université Abdou Moumouni de Niamey, mémoire de Master 2 IFA, version du 25 octobre 2026 (pseudonymisée)
+
+CONTENU
+  dataset_simple.csv                    une ligne par texte : texte, provenance (humain / ia)
+  dataset_francophone_ia_humain.csv     toutes les colonnes (dont split, pair_id, générateur, style de consigne)
+  dataset_francophone_ia_humain.parquet même contenu, format Parquet (pandas.read_parquet)
+  hf/                                   format Hugging Face : train / validation / test + fiche du dataset (README.md)
+  metadonnees.json                      statistiques, contrôles, audit des raccourcis, configuration
+
+CHIFFRES
+  996 textes = 498 paires (un segment humain + sa version IA)
+  Humain : extraits de mémoires et thèses de l'UAM (5 483 fichiers lus, 19 702 segments retenus)
+  IA : Claude Opus 5.5 (300) et Llama 3.2 3B en local (198)
+  5 styles de consigne : formel, synthèse, reformulation, étudiant, fidèle (garde chiffres et sigles)
+  Ensembles : train 696 / validation 150 / test 150, découpés par thèse (aucune thèse dans deux ensembles)
+
+LIRE LES DONNÉES (Python)
+  import pandas as pd
+  df = pd.read_parquet("dataset_francophone_ia_humain.parquet")
+  train = df[df.split == "train"]          # label : 0 = humain, 1 = IA
+
+CONFIDENTIALITÉ
+  Les textes humains proviennent de travaux de l'UAM. Courriels, téléphones, dédicaces, remerciements,
+  listes d'enseignants et serments ont été retirés, mais pas tous les noms propres cités dans les textes.
+  Les noms des dossiers et des fichiers (souvent ceux des auteurs) sont remplacés par des pseudonymes stables
+  (dossier_…, document_…) ; seuls la collection, la discipline et l'année de dépôt sont conservées.
+  Ne pas publier ce dataset sans l'accord de l'université.

@@ -1,0 +1,2105 @@
+{
+  "date": "2026-10-25",
+  "statistiques": {
+    "lignes": 996,
+    "par_label": {
+      "0": 498,
+      "1": 498
+    },
+    "par_split": {
+      "test": {
+        "lignes": 150,
+        "documents": 75,
+        "humain": 75,
+        "ia": 75
+      },
+      "train": {
+        "lignes": 696,
+        "documents": 348,
+        "humain": 348,
+        "ia": 348
+      },
+      "validation": {
+        "lignes": 150,
+        "documents": 75,
+        "humain": 75,
+        "ia": 75
+      }
+    },
+    "par_generateur": {
+      "humain": 498,
+      "claude-opus-5-5 (Claude Code)": 300,
+      "ollama:llama3.2:3b": 198
+    },
+    "par_type_prompt": {
+      "aucun": 498,
+      "synthese": 100,
+      "fidele": 100,
+      "reformulation": 100,
+      "formel": 99,
+      "etudiant": 99
+    },
+    "mots_moyens": {
+      "humain": 359.7,
+      "ia": 331.7
+    },
+    "documents_sources": 498,
+    "par_dossier": {
+      "BD2026UAM": {
+        "documents": 118,
+        "humain": 118,
+        "ia": 118,
+        "splits": [
+          "test",
+          "train",
+          "validation"
+        ]
+      },
+      "BD2026UAM/dossier_03bc5043e8": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "BD2026UAM/dossier_03f39b4c15": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "BD2026UAM/dossier_0f7b897273": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "BD2026UAM/dossier_11ebabb71d": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "BD2026UAM/dossier_1373a4761b": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "BD2026UAM/dossier_168de76e33": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "BD2026UAM/dossier_1781966fb3": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "BD2026UAM/dossier_2337e9205c": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "BD2026UAM/dossier_2b3e120bc0": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "BD2026UAM/dossier_2c4e77a7a7": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "BD2026UAM/dossier_3b53f6ce54": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "BD2026UAM/dossier_424250af53": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "BD2026UAM/dossier_56e98f34c9": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "BD2026UAM/dossier_5b902f0310": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "test"
+        ]
+      },
+      "BD2026UAM/dossier_5d8cdfc3d0": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "BD2026UAM/dossier_68b773c5e4": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "validation"
+        ]
+      },
+      "BD2026UAM/dossier_69fd48a2b4": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "BD2026UAM/dossier_6b84dd1b09": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "BD2026UAM/dossier_6e2bcd1206": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "BD2026UAM/dossier_897b34857a": {
+        "documents": 2,
+        "humain": 2,
+        "ia": 2,
+        "splits": [
+          "validation"
+        ]
+      },
+      "BD2026UAM/dossier_90c3c73bb6": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "BD2026UAM/dossier_aae216e9f0": {
+        "documents": 3,
+        "humain": 3,
+        "ia": 3,
+        "splits": [
+          "validation"
+        ]
+      },
+      "BD2026UAM/dossier_af472e8c24": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "BD2026UAM/dossier_b4b96bea58": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "BD2026UAM/dossier_b56332b9dd": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "test"
+        ]
+      },
+      "BD2026UAM/dossier_b9b9e19127": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "BD2026UAM/dossier_c9a892df9f": {
+        "documents": 2,
+        "humain": 2,
+        "ia": 2,
+        "splits": [
+          "test"
+        ]
+      },
+      "BD2026UAM/dossier_db0f02ea92": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "BD2026UAM/dossier_e0e3fe0c2a": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "BD2026UAM/dossier_f021e53fa7": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "BD2026UAM/dossier_ffddf1f289": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Chimie": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/DEPOT 2014- 2019": {
+        "documents": 14,
+        "humain": 14,
+        "ia": 14,
+        "splits": [
+          "test",
+          "train",
+          "validation"
+        ]
+      },
+      "THESE_BD_UAM/DEPOT 2020": {
+        "documents": 15,
+        "humain": 15,
+        "ia": 15,
+        "splits": [
+          "test",
+          "train",
+          "validation"
+        ]
+      },
+      "THESE_BD_UAM/DEPOT 2021": {
+        "documents": 31,
+        "humain": 31,
+        "ia": 31,
+        "splits": [
+          "test",
+          "train",
+          "validation"
+        ]
+      },
+      "THESE_BD_UAM/DEPOT 2022": {
+        "documents": 10,
+        "humain": 10,
+        "ia": 10,
+        "splits": [
+          "test"
+        ]
+      },
+      "THESE_BD_UAM/DEPOT 2023": {
+        "documents": 14,
+        "humain": 14,
+        "ia": 14,
+        "splits": [
+          "test",
+          "train",
+          "validation"
+        ]
+      },
+      "THESE_BD_UAM/DEPOT 2024": {
+        "documents": 6,
+        "humain": 6,
+        "ia": 6,
+        "splits": [
+          "validation"
+        ]
+      },
+      "THESE_BD_UAM/Geographie": {
+        "documents": 3,
+        "humain": 3,
+        "ia": 3,
+        "splits": [
+          "test"
+        ]
+      },
+      "THESE_BD_UAM/Informatique": {
+        "documents": 2,
+        "humain": 2,
+        "ia": 2,
+        "splits": [
+          "test"
+        ]
+      },
+      "THESE_BD_UAM/Lettres, Arts, Sciences de l’Homme et de la Société": {
+        "documents": 36,
+        "humain": 36,
+        "ia": 36,
+        "splits": [
+          "test",
+          "train",
+          "validation"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_0159deb1b4": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_01eb543de4": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_023f702c5f": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_027145b05d": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_03a88d22ae": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_03bed2b247": {
+        "documents": 2,
+        "humain": 2,
+        "ia": 2,
+        "splits": [
+          "validation"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_08234d40e8": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_093be410a3": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "test"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_0b9a3d61be": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_0be1b6d6db": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_0dd205a165": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_0e56182968": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_0f749e80d5": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_116fbf2058": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_1932f91aa3": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_1a5a1da554": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_1ab7f00a07": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_1c0c80fc3e": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_1c8ff5b712": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_1ea5bf2d82": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_200a3d07cc": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_209088f443": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "test"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_224af16bff": {
+        "documents": 2,
+        "humain": 2,
+        "ia": 2,
+        "splits": [
+          "validation"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_22e4659b63": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_24623bfacc": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "validation"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_24da90a748": {
+        "documents": 2,
+        "humain": 2,
+        "ia": 2,
+        "splits": [
+          "validation"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_2560b688e0": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_2cbadef99d": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_2e527cd41a": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "validation"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_2eb2f70930": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_2f681d92a2": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_3015f2acfd": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_308122a5cd": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "test"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_309633df5f": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_30c5c25be1": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_310188e18b": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_31bfc33457": {
+        "documents": 2,
+        "humain": 2,
+        "ia": 2,
+        "splits": [
+          "test"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_346c2b74e1": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_3493254dee": {
+        "documents": 2,
+        "humain": 2,
+        "ia": 2,
+        "splits": [
+          "test"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_34e64fc445": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_35aa700961": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_361216636c": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_370d2205e2": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_37a5f0853c": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_37f449cb0c": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_386f9ad066": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_3ab0993993": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_3adfc1e90d": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_3c6f4dd0ab": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_3f95bbde2b": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_4100cbd323": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_4425caf46b": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_494b665e6c": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_4adaa373df": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_4bce2c8a3c": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_4c71a0ae51": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "validation"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_51920e73b8": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_538225d494": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_564bbd457b": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "validation"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_568efaad5c": {
+        "documents": 2,
+        "humain": 2,
+        "ia": 2,
+        "splits": [
+          "test"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_5694fdd730": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_59b98d4072": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_5a3160c966": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_5ae35cb1b4": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_5f41057778": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_60af4431a5": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_62c756493e": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "test"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_632a6cc8c6": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_63bc865e61": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_6565577e26": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_6606f3c1f1": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_68385dcd57": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_6849b490af": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "validation"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_6905c5f898": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_69cdc86ed0": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_69d3c1226c": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_6a8038dbad": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_6c038fbb65": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "test"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_6c0edaa325": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_6e6c697e35": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_6f26049fc7": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_6f44312837": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_7051340def": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "test"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_70a6279e2c": {
+        "documents": 4,
+        "humain": 4,
+        "ia": 4,
+        "splits": [
+          "validation"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_7149e8323e": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_724e9a62cb": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_748dd71145": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_7639e7574a": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "test"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_7709e1c8d3": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_77294e4488": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "validation"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_775512fd72": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "test"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_77e0b2f8a8": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_78c042eb1c": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_79cfbeebc2": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_7a8177f4f4": {
+        "documents": 2,
+        "humain": 2,
+        "ia": 2,
+        "splits": [
+          "validation"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_7be527cfdf": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_7ce51b0d3b": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "test"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_7eaa5fd36d": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_7fb7eb860e": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_80a45a6a6e": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_8143bd51d9": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_81eaa73567": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "validation"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_8296756dd7": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_8331a76ec3": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_860225cf2b": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_8964c263ba": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "test"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_8a1b0f6feb": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_8a3904fb11": {
+        "documents": 2,
+        "humain": 2,
+        "ia": 2,
+        "splits": [
+          "validation"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_8b61368020": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_8da488b487": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_8ecf436417": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_938bea2838": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_93e84e2e28": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_9572097c1f": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_97c9716996": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_98366b13c6": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_9fda715e54": {
+        "documents": 2,
+        "humain": 2,
+        "ia": 2,
+        "splits": [
+          "test"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_a15626b380": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_a1b7e67256": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_a3f7bd8eec": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_a55ff3832c": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_a57e5882ca": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_a751e1d9d5": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_a95969c40c": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_ada0881355": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_adf1f5a6c7": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_af6646331a": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_b0c4c0cd4e": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_b1930c8173": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_b440eedcf4": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_b6740925af": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "validation"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_b7d9144b55": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_bb413cd933": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_bbded6af9d": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_bc8b788652": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "validation"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_bca6a2d2e0": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_bd466e0323": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_bd6fe1cb7f": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_bdf99633d0": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_bf9608f887": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_c18d2fc026": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_c19b2d306c": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_c1c2b72645": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_c34941c439": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "validation"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_c556a17f75": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_c62bcdcc4f": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_c65e3e9290": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_c6bde9acf1": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "test"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_c854ae4cba": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_c96e07dd55": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "test"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_cbc5c5bcb5": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_cc8f7f8fe7": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_ce4e0ad18d": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_cedd31365c": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "test"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_d17819eaf8": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_d1cfa57c71": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_d31ca1c4b6": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_d6ee8d0bac": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_d77fbda7a7": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_d908fd79b6": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "test"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_dac526d09b": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_db5fc9184f": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_dbf6824005": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "test"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_de0ed241db": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_de90ed55b3": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_df01d9f965": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_e00495bcea": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_e1bd48116f": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_e1d0086f67": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "test"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_e3a652fa7b": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "validation"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_e50ddc8c48": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_e5938d9d1e": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "validation"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_e5f8ea1324": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_e786c85500": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_e9df66c951": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "validation"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_e9e16f64dc": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_ea2eaafda9": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_ebb4bf2f6f": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "validation"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_ebf0971aff": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_ec84ccd961": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_ec8a463a67": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_ed571056a6": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_ed601fd72a": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_edc88e260d": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "validation"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_edfc4737fa": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "validation"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_ee68a3b08e": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "validation"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_efbd27e2db": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_f024e1dfc3": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_f02ed93b54": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "validation"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_f265c57289": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "validation"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_f30a209608": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_f577e658c1": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_f6502e9890": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "validation"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_f7d10ee468": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_f7e16957a1": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_f80456d5e3": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_f9d3b9929a": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_faa2303976": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "train"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_fd56f625b7": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "validation"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_fde2fc90a7": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "test"
+        ]
+      },
+      "THESE_BD_UAM/Medecine/dossier_fee65ca89e": {
+        "documents": 1,
+        "humain": 1,
+        "ia": 1,
+        "splits": [
+          "validation"
+        ]
+      }
+    }
+  },
+  "problemes": [],
+  "audit_raccourcis": {
+    "paires": 498,
+    "auc_tous": 0.8234646995204571,
+    "auc_normalise": 0.7841825752474237,
+    "par_indice": {
+      "mots": 0.6560722997653301,
+      "mots_par_phrase": 0.5711737945107641,
+      "paragraphes": 0.5487791419242934,
+      "chiffres": 0.6903161024385267,
+      "majuscules": 0.7161566013672074,
+      "ponctuation": 0.6711807233955719,
+      "parentheses": 0.8072223201714112,
+      "guillemets": 0.5544602938475667,
+      "longueur_mot": 0.5948927691051933
+    },
+    "moyennes": {
+      "mots": {
+        "humain": 359.69879518072287,
+        "ia": 331.6807228915663
+      },
+      "mots_par_phrase": {
+        "humain": 24.185234582435033,
+        "ia": 24.70437057128712
+      },
+      "paragraphes": {
+        "humain": 6.120481927710843,
+        "ia": 4.634538152610442
+      },
+      "chiffres": {
+        "humain": 1.5018932407552494,
+        "ia": 0.7767419080185717
+      },
+      "majuscules": {
+        "humain": 2.209113271442162,
+        "ia": 1.3244711311159956
+      },
+      "ponctuation": {
+        "humain": 0.19627347543048398,
+        "ia": 0.09872432514631509
+      },
+      "parentheses": {
+        "humain": 1.2336218875098437,
+        "ia": 0.3518804053902523
+      },
+      "guillemets": {
+        "humain": 0.5261044176706827,
+        "ia": 0.26706827309236947
+      },
+      "longueur_mot": {
+        "humain": 5.431353704701115,
+        "ia": 5.54953924004169
+      }
+    }
+  },
+  "configuration": {
+    "decoupage": {
+      "mots_min": 200,
+      "mots_max": 400,
+      "mots_min_document": 150,
+      "segments_max_par_document": 10
+    },
+    "nettoyage": {
+      "couper_bibliographie": true,
+      "couper_annexes": true,
+      "couper_pages_liminaires": true,
+      "supprimer_citations": true,
+      "exclure_fichiers_liminaires": true,
+      "motif_fichiers_exclus": "d[ée]dicace|remerciement|page.?de.?garde|sommaire|r[ée]sum|abstract|abr[ée]viation|sigle|liste.?des|table.?des|annexe|anex|ent[êe]te|couverture|curriculum|bibliograph|glossaire|avant.?propos",
+      "ocr": false,
+      "ocr_langue": "fra",
+      "ocr_dpi": 300
+    },
+    "generation": {
+      "types_prompt": [
+        "formel",
+        "synthese",
+        "reformulation",
+        "etudiant",
+        "fidele"
+      ],
+      "mode_confidentiel": false,
+      "graine": 42,
+      "tolerance_longueur": [
+        0.6,
+        1.5
+      ],
+      "essais_max": 2,
+      "pause_entre_appels": 0.5
+    },
+    "export": {
+      "ratio_train": 0.7,
+      "ratio_validation": 0.15,
+      "ratio_test": 0.15,
+      "regrouper_par": "auto",
+      "garder_paires_completes": true,
+      "pseudonymiser": true
+    }
+  }
+}

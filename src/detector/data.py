@@ -6,11 +6,15 @@ from .config import DATA_RAW, SEED
 
 
 def load_corpus(sample_frac: float = 1.0, seed: int = SEED) -> pd.DataFrame:
-    """Charge train_v2_drcat_02.csv, supprime les doublons et ajoute un identifiant.
+    """Charge train_v2_drcat_02.csv (ou sa version compressée .csv.gz fournie dans le dépôt),
+    supprime les doublons et ajoute un identifiant.
 
     Colonnes : id, text, label (0 = humain, 1 = IA), prompt_name, source, RDizzl3_seven.
     """
-    df = pd.read_csv(DATA_RAW / "train_v2_drcat_02.csv")
+    chemin = DATA_RAW / "train_v2_drcat_02.csv"
+    if not chemin.exists():
+        chemin = chemin.with_suffix(".csv.gz")   # pandas décompresse automatiquement
+    df = pd.read_csv(chemin)
     df = df.drop_duplicates(subset=["text"]).reset_index(drop=True)
     df.insert(0, "id", df.index)
     if sample_frac < 1.0:

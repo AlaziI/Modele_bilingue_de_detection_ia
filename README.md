@@ -19,18 +19,34 @@ api/                   API FastAPI : prédiction, lecture des documents, surlign
 frontend/              interface web React + Vite
 src/detector/          code du détecteur : configuration, données, caractéristiques, modèles, évaluation
 src/detector/textes/   lecture des documents (PDF, Word, OpenDocument, RTF, texte), nettoyage, découpage, langue
-models/                détecteurs entraînés, prêts à l'emploi (anglais : 29 Mo, français : 7 Mo)
+models/                tous les détecteurs entraînés (voir « Modèles fournis »)
 scripts/               entraînement, expériences et export du détecteur final
 notebooks/             notebook Kaggle d'origine et pipeline adapté, étape par étape
 tests/                 tests unitaires et d'intégration
 reports/               métriques, figures et rapports de chaque phase
-data/raw/              données d'entraînement (à télécharger, non versionnées)
+data/raw/              corpus anglais (Kaggle DAIGT v2, compressé) et fichiers de la compétition
+data/processed/        prédictions intermédiaires des expériences (phases 6 et 7)
+data/fr/               dataset francophone de l'UAM (humain contre IA), voir data/fr/LISEZMOI.txt
 lancer.sh              démarrage de l'API et de l'interface en une commande
 ```
 
-Les modèles utilisés par l'API sont fournis : **il n'est pas nécessaire de réentraîner quoi que ce soit pour utiliser
-le détecteur.** Les deux fichiers font moins de 100 Mo, la limite de GitHub par fichier : ils sont versionnés
-normalement, sans Git LFS.
+Les modèles et les données sont fournis : **il n'est pas nécessaire de réentraîner quoi que ce soit pour utiliser
+le détecteur.**
+
+### Modèles fournis
+
+| Fichier | Rôle | Taille |
+|---|---|---|
+| `models/detecteur_final.joblib` | détecteur anglais déployé (stacking), utilisé par l'API | 29 Mo |
+| `models/detecteur_fr.joblib` | détecteur français déployé, utilisé par l'API | 7 Mo |
+| `models/detecteur_complet.joblib` | ensemble entraîné sur tout le corpus anglais (`train.py --profil complet`) | 165 Mo, Git LFS |
+| `models/detecteur_rapide.joblib` | ensemble entraîné sur 30 % du corpus (`train.py --profil rapide`) | 171 Mo, Git LFS |
+| `models/detecteur_fr_brut.joblib` | détecteur français sur textes bruts (mise en page conservée) | 7 Mo |
+| `models/detecteur_fr_essai.joblib` | premier essai du détecteur français | 5 Mo |
+
+Les deux modèles de plus de 100 Mo (limite de GitHub par fichier) sont stockés avec **Git LFS**. Pour les
+récupérer, installer Git LFS avant de cloner : `sudo apt install git-lfs && git lfs install`. Sans Git LFS, ces deux
+fichiers ne sont que de petits pointeurs texte ; l'API et les tests n'en ont pas besoin et fonctionnent quand même.
 
 ## Prérequis
 
@@ -48,6 +64,7 @@ Testé sous Ubuntu.
 ## Installation
 
 ```bash
+sudo apt install git-lfs && git lfs install      # facultatif : modèles de plus de 100 Mo
 git clone https://github.com/AlaziI/Modele_bilingue_de_detection_ia.git
 cd Modele_bilingue_de_detection_ia
 python3 -m venv .venv
@@ -161,13 +178,14 @@ Rapports de chaque phase : dossier [reports/](reports/).
 
 ## Réentraîner le détecteur anglais (facultatif)
 
-Les données ne sont pas dans le dépôt (le fichier principal dépasse 100 Mo). Télécharger depuis Kaggle et placer
-dans `data/raw/` :
+Les données sont dans `data/raw/` :
 
-- `train_v2_drcat_02.csv`, du jeu de données *DAIGT V2 Train Dataset* (44 868 essais en anglais : 27 371 humains
-  du corpus Persuade et 17 497 générés par 15 modèles) ;
-- pour le notebook d'origine seulement : `train_essays.csv`, `train_prompts.csv`, `test_essays.csv` et
-  `sample_submission.csv`, de la compétition *LLM – Detect AI Generated Text*.
+- `train_v2_drcat_02.csv.gz` : le jeu Kaggle *DAIGT V2 Train Dataset* (44 868 essais en anglais : 27 371 humains
+  du corpus Persuade et 17 497 générés par 15 modèles). Il est compressé (29 Mo au lieu de 102 Mo) pour rester sous
+  la limite de GitHub ; le code le lit directement, sans décompression préalable. Le notebook d'origine attend
+  la version non compressée : `gunzip -k data/raw/train_v2_drcat_02.csv.gz` ;
+- `train_essays.csv`, `train_prompts.csv`, `test_essays.csv` et `sample_submission.csv` : fichiers de la
+  compétition *LLM – Detect AI Generated Text*, utilisés par le notebook d'origine.
 
 ```bash
 .venv/bin/python scripts/train.py --profil rapide     # 30 % du corpus, itérations réduites
@@ -186,11 +204,22 @@ Le pipeline est aussi détaillé étape par étape dans `notebooks/01_pipeline_l
 | `scripts/phase8_export.py` | détecteur final allégé (29 Mo) | ~2 min |
 | `scripts/phase11_robustesse.py` | fautes de frappe, connecteurs supprimés, textes mélangés | ~1 min |
 
-## Détecteur français
+## Détecteur français et dataset francophone
 
-Le détecteur français fourni (`models/detecteur_fr.joblib`) a été entraîné sur un corpus de travaux académiques de
-l'UAM, construit par un outil séparé qui ne fait pas partie de ce dépôt. Les scripts qui travaillent sur ce corpus
+Le dataset francophone est dans `data/fr/` : 996 textes (498 paires : un extrait de mémoire ou de thèse de l'UAM et
+sa version générée par Claude Opus 5.5 ou Llama 3.2), découpés en train / validation / test par thèse, aux formats
+CSV, Parquet et Hugging Face (`data/fr/hf/`). Contenu et confidentialité : [data/fr/LISEZMOI.txt](data/fr/LISEZMOI.txt).
+
+```python
+import pandas as pd
+df = pd.read_parquet("data/fr/dataset_francophone_ia_humain.parquet")
+train = df[df.split == "train"]          # label : 0 = humain, 1 = IA
+```
+
+Ce dataset a été construit par un outil séparé (extraction, nettoyage, génération des versions IA) qui ne fait pas
+partie de ce dépôt. Les scripts qui travaillent sur ce corpus
 (`scripts/phase12_reference_fr.py`, `phase13_detecteur_fr.py`, `phase13b_ablation_mise_en_page.py`,
 `phase14_bilingue.py`, `phase15_courbe_apprentissage.py`, `figures_visualisation.py`) sont fournis pour référence :
-ils ont besoin de ce corpus pour s'exécuter. Sans `models/detecteur_fr.joblib`, l'API reste
+ils lisent les fichiers intermédiaires de cet outil et ne s'exécutent pas sans lui, sauf `figures_visualisation.py`,
+qui lit `data/fr/`. Sans `models/detecteur_fr.joblib`, l'API reste
 anglaise.

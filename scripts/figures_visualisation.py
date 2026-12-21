@@ -32,7 +32,7 @@ BLEU, ORANGE, VERT, GRIS, NAVY = "#2f5bd3", "#c2410c", "#15803d", "#64748b", "#0
 NOMS_MODELES = {"mnb": "Naive Bayes", "sgd": "SGD", "lgb": "LightGBM", "cat": "CatBoost", "stacking": "Stacking"}
 STYLES = {"synthese": "Synthèse", "formel": "Formel", "etudiant": "Étudiant", "reformulation": "Reformulation",
           "fidele": "Fidèle"}
-DATASET_FR = RACINE / "dataset_fr/donnees/sortie/dataset_francophone_ia_humain.parquet"
+DATASET_FR = RACINE / "data/fr/dataset_francophone_ia_humain.parquet"
 CACHE = REPORTS_DIR / "visualisation_predictions.json"
 virgule = lambda v, n=3: f"{v:.{n}f}".replace(".", ",")  # noqa: E731
 
