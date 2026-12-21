@@ -12,6 +12,10 @@ textes français.
 Le logo de l'Université Abdou Moumouni (`frontend/public/logo-uam.png`) appartient à l'université ; il provient de
 son site (cvtheque.uam.edu.ne) et n'est utilisé ici que dans le cadre de ce mémoire.
 
+> **Installer le projet sur une autre machine ou l'héberger en ligne** : suivre le guide détaillé
+> [MISE_EN_PLACE.md](MISE_EN_PLACE.md) (prérequis, installation pas à pas, serveur avec Nginx et HTTPS,
+> variables de configuration, dépannage).
+
 ## Ce que contient le dépôt
 
 ```
