@@ -1,0 +1,100 @@
+{
+  "paires": 304,
+  "seuil": 0.54,
+  "global": {
+    "n": 608,
+    "roc_auc": 0.5424168975069252,
+    "exactitude": 0.5,
+    "f1": 0.0,
+    "vp": 0,
+    "fp": 0,
+    "vn": 304,
+    "fn": 304,
+    "rappel_ia": 0.0,
+    "faux_positifs_humain": 0.0
+  },
+  "probabilite_moyenne": {
+    "humain": 0.01168863034901995,
+    "ia": 0.01537112015600084
+  },
+  "par_generateur": {
+    "Claude": {
+      "n": 504,
+      "roc_auc": 0.4922697368421053,
+      "exactitude": 0.6031746031746031,
+      "f1": 0.0,
+      "vp": 0,
+      "fp": 0,
+      "vn": 304,
+      "fn": 200,
+      "rappel_ia": 0.0,
+      "faux_positifs_humain": 0.0
+    },
+    "Llama (local, Ollama)": {
+      "n": 408,
+      "roc_auc": 0.6388537449392713,
+      "exactitude": 0.7450980392156863,
+      "f1": 0.0,
+      "vp": 0,
+      "fp": 0,
+      "vn": 304,
+      "fn": 104,
+      "rappel_ia": 0.0,
+      "faux_positifs_humain": 0.0
+    }
+  },
+  "par_style": {
+    "formel": {
+      "n": 404,
+      "roc_auc": 0.5538157894736842,
+      "exactitude": 0.7524752475247525,
+      "f1": 0.0,
+      "vp": 0,
+      "fp": 0,
+      "vn": 304,
+      "fn": 100,
+      "rappel_ia": 0.0,
+      "faux_positifs_humain": 0.0
+    },
+    "reformulation": {
+      "n": 358,
+      "roc_auc": 0.44633284600389866,
+      "exactitude": 0.8491620111731844,
+      "f1": 0.0,
+      "vp": 0,
+      "fp": 0,
+      "vn": 304,
+      "fn": 54,
+      "rappel_ia": 0.0,
+      "faux_positifs_humain": 0.0
+    },
+    "synthese": {
+      "n": 354,
+      "roc_auc": 0.5346052631578947,
+      "exactitude": 0.8587570621468926,
+      "f1": 0.0,
+      "vp": 0,
+      "fp": 0,
+      "vn": 304,
+      "fn": 50,
+      "rappel_ia": 0.0,
+      "faux_positifs_humain": 0.0
+    },
+    "etudiant": {
+      "n": 404,
+      "roc_auc": 0.5868092105263158,
+      "exactitude": 0.7524752475247525,
+      "f1": 0.0,
+      "vp": 0,
+      "fp": 0,
+      "vn": 304,
+      "fn": 100,
+      "rappel_ia": 0.0,
+      "faux_positifs_humain": 0.0
+    }
+  },
+  "ligne_de_base_superficielle": {
+    "auc_tous": 0.938088865000448,
+    "auc_normalise": 0.8752247006479739
+  }
+}

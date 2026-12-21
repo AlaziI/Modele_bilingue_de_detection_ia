@@ -1,0 +1,119 @@
+{
+  "n_ia": 500,
+  "n_humains": 500,
+  "n_paires_melange": 500,
+  "seuil": 0.54,
+  "transformations": [
+    {
+      "condition": "original",
+      "ia_detectes": 0.994,
+      "humains_accuses": 0.0,
+      "p_ia_mediane_textes_ia": 0.9999998661570755,
+      "roc_auc": 0.999032
+    },
+    {
+      "condition": "fautes de frappe 2 %",
+      "ia_detectes": 0.99,
+      "humains_accuses": 0.0,
+      "p_ia_mediane_textes_ia": 0.9999995071171082,
+      "roc_auc": 0.999012
+    },
+    {
+      "condition": "fautes de frappe 5 %",
+      "ia_detectes": 0.992,
+      "humains_accuses": 0.002,
+      "p_ia_mediane_textes_ia": 0.9999984071750225,
+      "roc_auc": 0.999112
+    },
+    {
+      "condition": "fautes de frappe 10 %",
+      "ia_detectes": 0.988,
+      "humains_accuses": 0.0,
+      "p_ia_mediane_textes_ia": 0.999988328571034,
+      "roc_auc": 0.998772
+    },
+    {
+      "condition": "fautes de frappe 20 %",
+      "ia_detectes": 0.962,
+      "humains_accuses": 0.0,
+      "p_ia_mediane_textes_ia": 0.9997514723327022,
+      "roc_auc": 0.9988600000000001
+    },
+    {
+      "condition": "fautes d'élève",
+      "ia_detectes": 0.984,
+      "humains_accuses": 0.0,
+      "p_ia_mediane_textes_ia": 0.9999872294842597,
+      "roc_auc": 0.9983
+    },
+    {
+      "condition": "sans connecteurs",
+      "ia_detectes": 0.986,
+      "humains_accuses": 0.0,
+      "p_ia_mediane_textes_ia": 0.9999986858975998,
+      "roc_auc": 0.9990479999999999
+    },
+    {
+      "condition": "fautes d'élève + sans connecteurs",
+      "ia_detectes": 0.974,
+      "humains_accuses": 0.0,
+      "p_ia_mediane_textes_ia": 0.9999740656557359,
+      "roc_auc": 0.998476
+    }
+  ],
+  "melange": [
+    {
+      "part_ia": 0,
+      "classes_ia": 0.0,
+      "p_ia_mediane": 0.00010954019480416408,
+      "p_ia_moyenne": 0.00883316952498922
+    },
+    {
+      "part_ia": 0.25,
+      "classes_ia": 0.292,
+      "p_ia_mediane": 0.057800139484912395,
+      "p_ia_moyenne": 0.30443817106356963
+    },
+    {
+      "part_ia": 0.5,
+      "classes_ia": 0.696,
+      "p_ia_mediane": 0.9530639263732148,
+      "p_ia_moyenne": 0.6963847859155469
+    },
+    {
+      "part_ia": 0.75,
+      "classes_ia": 0.916,
+      "p_ia_mediane": 0.9997673557904774,
+      "p_ia_moyenne": 0.9071642100705263
+    },
+    {
+      "part_ia": 1,
+      "classes_ia": 0.994,
+      "p_ia_mediane": 0.9999998661570755,
+      "p_ia_moyenne": 0.9886710073319394
+    }
+  ],
+  "exemple": {
+    "original": "Many people believe it is not advantageous to go beyond what they have already mastered, with the idea that it opens up the potential risk for failure. They may cite examples such as taking on a career path they do not have the necessary experience to excel in, or attempting a project they are under-prepared for. \n\nHowever, taking on more than what you have already mastered can be incredibly beneficial. It can stretch your boundaries and allow you to explore new and innovative ways to tackle whatever task is in front of you. It can also provide invaluable experience and learning opportunities,",
+    "fautes_eleve_sans_connecteurs": "Many people believe it is not advantageous to go beyond what they have already mastered with the idea that it opens up the potential risk for failure. They may cite examples such as taking on a career path they do not have the necessary experience to excel in, or attempting a project they are under-prepared for. \n\nTaking on more than what you have already mastered can be incredibly beneficial. It can stretch your boundaries and allow you to explore new and innovative ways to tackle whatever task is in front of you. It can also provide invaluable experience and learning opportunities such as in"
+  },
+  "ampleur_des_modifications_textes_ia": {
+    "fautes d'élève": {
+      "textes_modifies": 1.0,
+      "mots_modifies_moyenne": 0.06005746965260215
+    },
+    "sans connecteurs": {
+      "textes_modifies": 0.86,
+      "mots_modifies_moyenne": 0.020431198496802205
+    },
+    "fautes de frappe 20 %": {
+      "textes_modifies": 1.0,
+      "mots_modifies_moyenne": 0.170947099176594
+    },
+    "fautes d'élève + sans connecteurs": {
+      "textes_modifies": 1.0,
+      "mots_modifies_moyenne": 0.07558935362809939
+    },
+    "connecteurs_supprimes_par_texte_ia": 2.882
+  }
+}

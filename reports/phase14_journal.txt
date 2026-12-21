@@ -1,0 +1,12 @@
+Français : 996 textes · anglais : 3000 (entraînement), 2000 (test)
+  B anglais seul prêt (109 s)
+  pli 1/5 : A 0.966 · C 0.950 · C½ 0.962 (344 s)
+  pli 2/5 : A 0.953 · C 0.926 · C½ 0.958 (576 s)
+  pli 3/5 : A 0.966 · C 0.957 · C½ 0.942 (806 s)
+  pli 4/5 : A 0.977 · C 0.958 · C½ 0.967 (1023 s)
+  pli 5/5 : A 0.957 · C 0.939 · C½ 0.943 (1241 s)
+Modèle                      AUC français [IC95]        « fidèle »  AUC anglais
+français seul               0.963 [0.950–0.974]   0.860      n.d.
+anglais seul                0.502 [0.466–0.541]   0.562      0.998
+bilingue (+3000 anglais)    0.945 [0.932–0.959]   0.818      0.998
+bilingue (+1500 anglais)    0.953 [0.939–0.966]   0.828      0.998

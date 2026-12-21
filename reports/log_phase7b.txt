@@ -1,0 +1,19 @@
+tranche_mots    n  n_ia  n_humain  exactitude_origine  auc_origine  exactitude_logits  auc_logits  exactitude_stacking  auc_stacking
+        <200  683   251       432              0.9253       0.9964             0.9283      0.9996               0.9927        0.9999
+     200–299 2248  1025      1223              0.9818       0.9991             0.9849      0.9998               0.9982        0.9998
+     300–399 2797  1541      1256              0.9878       0.9995             0.9871      0.9999               0.9979        0.9999
+     400–599 2264   630      1634              0.9872       0.9985             0.9876      0.9990               0.9943        0.9988
+        ≥600  982    53       929              1.0000       1.0000             1.0000      1.0000               0.9990        1.0000
+[    5.0 s] Modèle complet chargé
+[   18.1 s] Tronqué à 25 mots : AUC stacking = 0.9845
+[   33.1 s] Tronqué à 50 mots : AUC stacking = 0.9936
+[   56.6 s] Tronqué à 100 mots : AUC stacking = 0.9976
+[   92.6 s] Tronqué à 200 mots : AUC stacking = 0.9989
+[  156.3 s] Tronqué à complet mots : AUC stacking = 0.9996
+ n_mots  auc_mnb  auc_sgd  auc_lgb  auc_cat  auc_vote_origine  rappel_ia_origine  fpr_humain_origine  auc_vote_logits  rappel_ia_logits  fpr_humain_logits  auc_vote_stacking  rappel_ia_stacking  fpr_humain_stacking
+     25   0.9848   0.9747   0.8240   0.8391            0.9683             0.2043              0.0005           0.9815            0.5606             0.0005             0.9845              0.9969               0.6134
+     50   0.9945   0.9906   0.8895   0.8985            0.9784             0.4280              0.0013           0.9912            0.7194             0.0005             0.9936              0.9957               0.3177
+    100   0.9978   0.9972   0.9424   0.9397            0.9866             0.6749              0.0029           0.9959            0.8186             0.0004             0.9976              0.9951               0.1034
+    200   0.9990   0.9988   0.9763   0.9695            0.9932             0.8289              0.0046           0.9982            0.8711             0.0000             0.9989              0.9917               0.0206
+complet   0.9993   0.9995   0.9979   0.9953            0.9991             0.9597              0.0026           0.9996            0.9580             0.0000             0.9996              0.9946               0.0018
+[  163.5 s] Écrit : reports/phase7_seuil_longueur.json et 2 figures

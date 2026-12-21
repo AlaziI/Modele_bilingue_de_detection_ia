@@ -1,0 +1,30 @@
+[   3.2 s] 500 textes IA, 500 textes humains
+[   6.8 s] original                             IA détectés 99.4%  humains accusés 0.0%  AUC 0.9990
+[  10.9 s] fautes de frappe 2 %                 IA détectés 99.0%  humains accusés 0.0%  AUC 0.9990
+[  15.0 s] fautes de frappe 5 %                 IA détectés 99.2%  humains accusés 0.2%  AUC 0.9991
+[  19.3 s] fautes de frappe 10 %                IA détectés 98.8%  humains accusés 0.0%  AUC 0.9988
+[  24.1 s] fautes de frappe 20 %                IA détectés 96.2%  humains accusés 0.0%  AUC 0.9989
+[  28.3 s] fautes d'élève                       IA détectés 98.4%  humains accusés 0.0%  AUC 0.9983
+[  31.8 s] sans connecteurs                     IA détectés 98.6%  humains accusés 0.0%  AUC 0.9990
+[  36.3 s] fautes d'élève + sans connecteurs    IA détectés 97.4%  humains accusés 0.0%  AUC 0.9985
+[  39.6 s] mélange 0% IA : 0.0% classés IA (médiane P = 0.000)
+[  41.7 s] mélange 25% IA : 29.2% classés IA (médiane P = 0.058)
+[  43.7 s] mélange 50% IA : 69.6% classés IA (médiane P = 0.953)
+[  45.6 s] mélange 75% IA : 91.6% classés IA (médiane P = 1.000)
+[  47.4 s] mélange 100% IA : 99.4% classés IA (médiane P = 1.000)
+                        condition  ia_detectes  humains_accuses  p_ia_mediane_textes_ia  roc_auc
+                         original        0.994            0.000                  1.0000   0.9990
+             fautes de frappe 2 %        0.990            0.000                  1.0000   0.9990
+             fautes de frappe 5 %        0.992            0.002                  1.0000   0.9991
+            fautes de frappe 10 %        0.988            0.000                  1.0000   0.9988
+            fautes de frappe 20 %        0.962            0.000                  0.9998   0.9989
+                   fautes d'élève        0.984            0.000                  1.0000   0.9983
+                 sans connecteurs        0.986            0.000                  1.0000   0.9990
+fautes d'élève + sans connecteurs        0.974            0.000                  1.0000   0.9985
+ part_ia  classes_ia  p_ia_mediane  p_ia_moyenne
+    0.00       0.000        0.0001        0.0088
+    0.25       0.292        0.0578        0.3044
+    0.50       0.696        0.9531        0.6964
+    0.75       0.916        0.9998        0.9072
+    1.00       0.994        1.0000        0.9887
+[  49.3 s] Écrit : reports/phase11_robustesse.json et reports/figures/phase11_robustesse.png

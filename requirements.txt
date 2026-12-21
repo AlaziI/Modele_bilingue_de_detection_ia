@@ -1,0 +1,37 @@
+# Dépendances Python du détecteur (Python 3.12 ou plus récent ; testé avec Python 3.14).
+# Les versions sont figées : les modèles fournis dans models/ ont été sérialisés avec exactement
+# ces versions de scikit-learn, LightGBM, CatBoost et tokenizers.
+
+# Apprentissage et modèles
+scikit-learn==1.9.0
+numpy==2.4.6
+scipy==1.18.0
+pandas==3.0.3
+pyarrow==25.0.1
+joblib==1.5.3
+lightgbm==4.7.0
+catboost==1.2.10
+tokenizers==0.23.3
+matplotlib==3.11.0
+
+# API
+fastapi==0.161.0
+starlette==1.3.1
+uvicorn==0.40.0
+pydantic==2.13.4
+python-multipart==0.0.32   # envoi de fichiers à l'API (/extraire)
+
+# Lecture et surlignage des documents
+python-docx==1.2.0
+lxml==6.1.3
+pypdf==6.19.0              # secours si pdftotext (poppler-utils) est absent
+
+# Tests et notebooks
+pytest==9.0.3
+httpx==0.28.1
+ipykernel==6.31.0
+
+# Facultatif : lecture des PDF scannés par OCR (et : sudo apt install tesseract-ocr tesseract-ocr-fra)
+# pytesseract==0.3.13
+# pdf2image==1.17.0
+# pillow==12.3.0

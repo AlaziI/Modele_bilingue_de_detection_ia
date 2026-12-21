@@ -1,0 +1,54 @@
+[    5.6 s] Données : 10768 entraînement / 2692 test
+
+
+
+[   12.4 s] Tokenizer BPE appris (30522 tokens)
+[   60.1 s] TF-IDF : 2097152 colonnes, 13,513,417 valeurs non nulles
+[  345.3 s] Ensemble entraîné
+{
+  "profil": "rapide",
+  "n_train": 10768,
+  "n_test": 2692,
+  "ensemble": {
+    "roc_auc": 0.9983330433269533,
+    "accuracy": 0.9810549777117384,
+    "precision": 0.9960278053624627,
+    "recall": 0.9552380952380952,
+    "f1": 0.9752066115702479,
+    "confusion": {
+      "tn": 1638,
+      "fp": 4,
+      "fn": 47,
+      "tp": 1003
+    },
+    "threshold": 0.5
+  },
+  "par_modele_auc": {
+    "mnb": 0.9994199872397193,
+    "sgd": 0.9991781219186822,
+    "lgb": 0.9959671712777681,
+    "cat": 0.994890667594687
+  },
+  "duree_s": 347.9
+}
+                                    label     n  taux_correct
+source                                                       
+chat_gpt_moth                           1   151      0.847682
+cohere-command                          1    21      0.857143
+llama_70b_v1                            1    72      0.916667
+mistral7binstruct_v2                    1   145      0.944828
+palm-text-bison1                        1    20      0.950000
+mistralai/Mistral-7B-Instruct-v0.1      1    20      0.950000
+darragh_claude_v6                       1    47      0.957447
+mistral7binstruct_v1                    1   153      0.986928
+train_essays                            0    98      0.989796
+persuade_corpus                         0  1545      0.997411
+falcon_180b_v1                          1    67      1.000000
+llama2_chat                             1   149      1.000000
+NousResearch/Llama-2-7b-chat-hf         1    21      1.000000
+kingki19_palm                           1    77      1.000000
+radek_500                               1    25      1.000000
+darragh_claude_v7                       1    73      1.000000
+radekgpt4                               1     8      1.000000
+[  356.7 s] Sauvegardé : models/detecteur_rapide.joblib
+DUREE 6:16.19  RAM_MAX 2506496 Ko

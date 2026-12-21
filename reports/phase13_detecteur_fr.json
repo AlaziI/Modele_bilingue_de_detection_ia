@@ -1,0 +1,96 @@
+{
+  "textes": 996,
+  "paires": 498,
+  "groupes": 465,
+  "normalisation": "mise_en_page_neutre",
+  "hyperparametres": {
+    "vocab_size": 8000,
+    "k_best": 20000,
+    "k_best_cat": 10000,
+    "lgb_n_estimators": 400,
+    "cat_iterations": 500
+  },
+  "validation_croisee": {
+    "roc_auc": 0.9368316640054192,
+    "ic95": [
+      0.9213282263157389,
+      0.9502276188650429
+    ],
+    "f1": 0.8731268731268731,
+    "exactitude": 0.8724899598393574,
+    "detection_a_1pc_faux_positifs": 0.5823293172690763,
+    "par_modele": {
+      "mnb": 0.9046023451234657,
+      "sgd": 0.9149933065595716,
+      "lgb": 0.8653590264673151,
+      "cat": 0.8982012386896987
+    },
+    "par_generateur": {
+      "claude-opus-5-5 (Claude Code)": 0.9093574297188755,
+      "ollama:llama3.2:3b": 0.9784592917123038
+    },
+    "par_style": {
+      "etudiant": 0.9728611415358404,
+      "fidele": 0.8046586345381526,
+      "formel": 0.96734412397063,
+      "reformulation": 0.9532530120481928,
+      "synthese": 0.9867068273092369
+    }
+  },
+  "ligne_de_base_superficielle": 0.8222649634683312,
+  "ablation_normalise": {
+    "detecteur": 0.9363316720698053,
+    "ligne_de_base": 0.7853986226028613
+  },
+  "modele_final": {
+    "n_train": 696,
+    "n_validation": 150,
+    "n_test": 150,
+    "seuil": 0.5408497569293658,
+    "regle_seuil": "fpr",
+    "test": {
+      "roc_auc": 0.9402666666666667,
+      "ic95": [
+        0.9012020757020757,
+        0.9723157051282051
+      ],
+      "f1": 0.8707482993197279,
+      "exactitude": 0.8733333333333333,
+      "detection_a_1pc_faux_positifs": 0.7066666666666667,
+      "seuil": 0.5408497569293658,
+      "fp": 8,
+      "fn": 11,
+      "rappel_ia": 0.8533333333333334
+    },
+    "test_par_regle": {
+      "f1": {
+        "roc_auc": 0.9402666666666667,
+        "ic95": [
+          0.9012020757020757,
+          0.9723157051282051
+        ],
+        "f1": 0.8466257668711656,
+        "exactitude": 0.8333333333333334,
+        "detection_a_1pc_faux_positifs": 0.7066666666666667,
+        "seuil": 0.31999999999999995,
+        "fp": 19,
+        "fn": 6,
+        "rappel_ia": 0.92
+      },
+      "fpr": {
+        "roc_auc": 0.9402666666666667,
+        "ic95": [
+          0.9012020757020757,
+          0.9723157051282051
+        ],
+        "f1": 0.8707482993197279,
+        "exactitude": 0.8733333333333333,
+        "detection_a_1pc_faux_positifs": 0.7066666666666667,
+        "seuil": 0.5408497569293658,
+        "fp": 8,
+        "fn": 11,
+        "rappel_ia": 0.8533333333333334
+      }
+    }
+  }
+}

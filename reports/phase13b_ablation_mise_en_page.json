@@ -1,0 +1,22 @@
+{
+  "brut": {
+    "detecteur": 0.9654441057402301,
+    "ligne_de_base": 0.8219262592538831,
+    "style_fidele": 0.8697791164658634
+  },
+  "sans_sauts_de_ligne": {
+    "detecteur": 0.9380413219141628,
+    "ligne_de_base": 0.822704472508508,
+    "style_fidele": 0.8012048192771084
+  },
+  "mise_en_page_neutre": {
+    "detecteur": 0.9368316640054192,
+    "ligne_de_base": 0.8222649634683312,
+    "style_fidele": 0.8046586345381526
+  },
+  "mise_en_page_neutre_et_chiffres": {
+    "detecteur": 0.9363316720698053,
+    "ligne_de_base": 0.7853986226028613,
+    "style_fidele": 0.7963052208835341
+  }
+}

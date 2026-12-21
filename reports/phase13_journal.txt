@@ -1,0 +1,22 @@
+996 textes (498 humains, 498 IA), 465 thèses/documents
+Validation croisée groupée par thèse textes bruts
+  pli 1/5 : AUC 0.941 (31 s)
+  pli 2/5 : AUC 0.944 (30 s)
+  pli 3/5 : AUC 0.933 (31 s)
+  pli 4/5 : AUC 0.954 (30 s)
+  pli 5/5 : AUC 0.929 (30 s)
+Ablation textes normalisés (chiffres et parenthèses neutralisés)
+  pli 1/5 : AUC 0.923 (32 s)
+  pli 2/5 : AUC 0.944 (30 s)
+  pli 3/5 : AUC 0.924 (31 s)
+  pli 4/5 : AUC 0.962 (31 s)
+  pli 5/5 : AUC 0.940 (31 s)
+Modèle final : train → validation (stacking, seuil) → test
+  → models/detecteur_fr.joblib (seuil 0.54)
+AUC (validation croisée par thèse) : 0.937 [IC95 0.921–0.950] · ligne de base superficielle 0.822
+Textes normalisés : détecteur 0.936, ligne de base 0.785
+Par modèle : {'mnb': 0.905, 'sgd': 0.915, 'lgb': 0.865, 'cat': 0.898}
+Par générateur : {'claude-opus-5-5 (Claude Code)': 0.909, 'ollama:llama3.2:3b': 0.978}
+Par style : {'etudiant': 0.973, 'fidele': 0.805, 'formel': 0.967, 'reformulation': 0.953, 'synthese': 0.987}
+Test final, seuil « f1 » 0.32 : AUC 0.940, F1 0.847, exactitude 83.3%, 19 humains accusés, 6 textes IA manqués
+Test final, seuil « fpr » 0.54 : AUC 0.940, F1 0.871, exactitude 87.3%, 8 humains accusés, 11 textes IA manqués

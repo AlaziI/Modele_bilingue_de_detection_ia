@@ -1,0 +1,39 @@
+# Environnements et caches Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+catboost_info/
+*.egg-info/
+
+# Interface React
+frontend/node_modules/
+frontend/dist/
+
+# Données d'entraînement (trop volumineuses pour GitHub : voir le README)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Modèles : seuls ceux qu'utilise l'API sont versionnés
+models/*
+!models/detecteur_final.joblib
+!models/detecteur_final.json
+!models/detecteur_fr.joblib
+
+# Documents (hors de cette version du dépôt)
+*.pdf
+*.doc
+*.docx
+*.ppt
+*.pptx
+
+# Divers
+.env
+.vscode/
+.idea/
+.DS_Store
+*.log

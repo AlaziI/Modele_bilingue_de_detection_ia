@@ -1,0 +1,15 @@
+[    1.5 s] Probabilités du modèle complet sur le test : OK
+[    1.5 s] Probabilités sur la validation : OK
+[   38.2 s] Poids optimisés, log loss : {'mnb': np.float64(0.25), 'sgd': np.float64(0.0), 'lgb': np.float64(0.75), 'cat': np.float64(0.0)} ; AUC : {'mnb': np.float64(0.6), 'sgd': np.float64(0.35), 'lgb': np.float64(0.05), 'cat': np.float64(0.0)}
+                    configuration  roc_auc  ic95_bas  ic95_haut  log_loss  f1_seuil_0.5  seuil_val  f1_seuil_val  fp  fn  tpr_a_fpr_0.5%
+                         mnb seul  0.99933   0.99876    0.99974   0.10730       0.95068      0.050       0.98668   0  92         0.99543
+                         sgd seul  0.99949   0.99899    0.99981   0.13646       0.98108      0.340       0.99259  34  18         0.99400
+                         lgb seul  0.99789   0.99716    0.99851   0.05383       0.97835      0.530       0.97818  35 116         0.95771
+                         cat seul  0.99531   0.99411    0.99634   0.10486       0.96254      0.395       0.96636  49 182         0.93886
+           Vote poids d'origine  0.99907   0.99862    0.99939   0.08853       0.97745      0.370       0.98418  32  78         0.97200
+               Vote poids égaux  0.99924   0.99882    0.99954   0.08210       0.97873      0.330       0.98621  29  67         0.98029
+Vote poids optimisés (log loss)  0.99871   0.99819    0.99914   0.05175       0.98018      0.480       0.98063  26 108         0.97114
+     Vote poids optimisés (AUC)  0.99955   0.99906    0.99986   0.08853       0.95600      0.155       0.99399  13  29         0.99543
+ Moyenne des logits (poids égaux)  0.99962   0.99927    0.99985   0.04454       0.97855      0.100       0.99314  21  27         0.99429
+ Stacking (régression logistique)  0.99959   0.99919    0.99986   0.01337       0.99585      0.540       0.99570   7  23         0.99571
+[  144.5 s] Écrit : reports/phase6_resultats.json

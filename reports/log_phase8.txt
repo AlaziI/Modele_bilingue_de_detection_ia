@@ -1,0 +1,20 @@
+{
+  "taille_mo": 29.2,
+  "chargement_s": 0.77,
+  "latence_1_texte_ms": 53,
+  "latence_100_textes_s": 0.4,
+  "latence_explication_ms": 10,
+  "ecart_max_par_modele": {
+    "mnb": 0.000262,
+    "sgd": 0.0,
+    "lgb": 0.0,
+    "cat": 0.0
+  },
+  "ecart_max_stacking": 0.0001414347816065531,
+  "decisions_differentes": 0,
+  "test_roc_auc": 0.9995931416044679,
+  "test_f1": 0.9957044673539519,
+  "test_fp": 7,
+  "test_fn": 23
+}
+Exemple d'explication : {"vers_ia": [{"ngramme": ". It's", "contribution": 0.03866950049996376}, {"ngramme": "and it's", "contribution": 0.010355249047279358}, {"ngramme": "At the", "contribution": 0.005172120872884989}], "vers_humain": [{"ngramme": "more than one", "contribution": -0.014709110371768475}, {"ngramme": ".", "contribution": -0.013392334803938866}, {"ngramme": "is a very", "contribution": -0.011870780028402805}]}

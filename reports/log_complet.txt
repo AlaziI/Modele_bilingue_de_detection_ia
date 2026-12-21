@@ -1,0 +1,54 @@
+[    1.6 s] Données : 35894 entraînement / 8974 test
+
+
+
+[   23.6 s] Tokenizer BPE appris (30522 tokens)
+[  158.1 s] TF-IDF : 2097152 colonnes, 44,927,263 valeurs non nulles
+[ 2017.5 s] Ensemble entraîné
+{
+  "profil": "complet",
+  "n_train": 35894,
+  "n_test": 8974,
+  "ensemble": {
+    "roc_auc": 0.9990731249021347,
+    "accuracy": 0.9827278805437932,
+    "precision": 0.9958493922324341,
+    "recall": 0.9597142857142857,
+    "f1": 0.9774479848683253,
+    "confusion": {
+      "tn": 5460,
+      "fp": 14,
+      "fn": 141,
+      "tp": 3359
+    },
+    "threshold": 0.5
+  },
+  "par_modele_auc": {
+    "mnb": 0.999325225742471,
+    "sgd": 0.9994850983871809,
+    "lgb": 0.9978903387441933,
+    "cat": 0.9953106372983976
+  },
+  "duree_s": 2028.9
+}
+                                    label     n  taux_correct
+source                                                       
+radekgpt4                               1    46      0.847826
+chat_gpt_moth                           1   457      0.881838
+llama_70b_v1                            1   200      0.905000
+cohere-command                          1    82      0.914634
+mistral7binstruct_v2                    1   496      0.943548
+palm-text-bison1                        1    69      0.956522
+darragh_claude_v7                       1   219      0.972603
+darragh_claude_v6                       1   205      0.980488
+falcon_180b_v1                          1   195      0.984615
+mistral7binstruct_v1                    1   492      0.987805
+NousResearch/Llama-2-7b-chat-hf         1    85      0.988235
+llama2_chat                             1   495      0.995960
+train_essays                            0   291      0.996564
+persuade_corpus                         0  5184      0.997299
+mistralai/Mistral-7B-Instruct-v0.1      1    83      1.000000
+kingki19_palm                           1   275      1.000000
+radek_500                               1   100      1.000000
+[ 2035.6 s] Sauvegardé : models/detecteur_complet.joblib
+DUREE 34:04.81  RAM_MAX 2523260 Ko

@@ -1,0 +1,67 @@
+[    1.4 s] Référence (aléatoire) : 17947 entraînement / 4487 test
+
+
+
+[  354.2 s]   auc_vote_origine=0.9984, rappel_ia_vote_origine=0.9566, auc_vote_optimise=0.9976, rappel_ia_vote_optimise=0.9589
+[  354.3 s] Générateur non vu : Mistral : 17069 entraînement / 5365 test
+
+
+
+[  613.4 s]   auc_vote_origine=0.9974, rappel_ia_vote_origine=0.9387, auc_vote_optimise=0.9946, rappel_ia_vote_optimise=0.9444
+[  613.5 s] Générateur non vu : Llama : 17689 entraînement / 4745 test
+
+
+
+[  863.5 s]   auc_vote_origine=0.9735, rappel_ia_vote_origine=0.5852, auc_vote_optimise=0.9634, rappel_ia_vote_optimise=0.6275
+[  863.6 s] Générateur non vu : Claude : 18717 entraînement / 3717 test
+
+
+
+[ 1120.3 s]   auc_vote_origine=0.9987, rappel_ia_vote_origine=0.9684, auc_vote_optimise=0.9975, rappel_ia_vote_optimise=0.9673
+[ 1120.3 s] Générateur non vu : PaLM : 18867 entraînement / 3567 test
+
+
+
+[ 1369.1 s]   auc_vote_origine=0.9984, rappel_ia_vote_origine=0.8819, auc_vote_optimise=0.9969, rappel_ia_vote_optimise=0.9060
+[ 1369.2 s] Générateur non vu : GPT : 18393 entraînement / 4041 test
+
+
+
+[ 1621.7 s]   auc_vote_origine=0.9904, rappel_ia_vote_origine=0.6771, auc_vote_optimise=0.9866, rappel_ia_vote_optimise=0.7400
+[ 1621.8 s] Générateur non vu : Falcon : 19129 entraînement / 3305 test
+
+
+
+[ 1876.1 s]   auc_vote_origine=0.9995, rappel_ia_vote_origine=0.9683, auc_vote_optimise=0.9991, rappel_ia_vote_optimise=0.9718
+[ 1876.2 s] Générateur non vu : Cohere : 19523 entraînement / 2911 test
+
+
+
+[ 2134.5 s]   auc_vote_origine=0.9937, rappel_ia_vote_origine=0.8563, auc_vote_optimise=0.9902, rappel_ia_vote_optimise=0.8448
+[ 2134.5 s] Sujets non vus (groupe 1) : 17127 entraînement / 5307 test
+
+
+
+[ 2386.6 s]   auc_vote_origine=0.9949, rappel_ia_vote_origine=0.8972, auc_vote_optimise=0.9914, rappel_ia_vote_optimise=0.9068
+[ 2386.6 s] Sujets non vus (groupe 2) : 15868 entraînement / 6566 test
+
+
+
+[ 2627.7 s]   auc_vote_origine=0.9869, rappel_ia_vote_origine=0.7076, auc_vote_optimise=0.9799, rappel_ia_vote_optimise=0.7261
+[ 2627.7 s] Sujets non vus (groupe 3) : 11873 entraînement / 10561 test
+
+
+
+[ 2834.1 s]   auc_vote_origine=0.9944, rappel_ia_vote_origine=0.8617, auc_vote_optimise=0.9931, rappel_ia_vote_optimise=0.9084
+                 experience  n_train  n_test  n_test_ia  n_test_humain  auc_mnb  auc_sgd  auc_lgb  auc_cat  auc_vote_origine  rappel_ia_vote_origine  fpr_humain_vote_origine  auc_vote_optimise  rappel_ia_vote_optimise  fpr_humain_vote_optimise
+      Référence (aléatoire)    17947    4487       1750           2737   0.9989   0.9993   0.9964   0.9943            0.9984                  0.9566                   0.0015             0.9976                   0.9589                    0.0033
+Générateur non vu : Mistral    17069    5365       2628           2737   0.9981   0.9980   0.9937   0.9941            0.9974                  0.9387                   0.0004             0.9946                   0.9444                    0.0018
+  Générateur non vu : Llama    17689    4745       2008           2737   0.9755   0.9779   0.9621   0.9257            0.9735                  0.5852                   0.0011             0.9634                   0.6275                    0.0040
+ Générateur non vu : Claude    18717    3717        980           2737   0.9972   0.9996   0.9973   0.9959            0.9987                  0.9684                   0.0011             0.9975                   0.9673                    0.0040
+   Générateur non vu : PaLM    18867    3567        830           2737   1.0000   1.0000   0.9901   0.9872            0.9984                  0.8819                   0.0011             0.9969                   0.9060                    0.0051
+    Générateur non vu : GPT    18393    4041       1304           2737   1.0000   0.9992   0.9664   0.9415            0.9904                  0.6771                   0.0018             0.9866                   0.7400                    0.0033
+ Générateur non vu : Falcon    19129    3305        568           2737   1.0000   1.0000   0.9980   0.9969            0.9995                  0.9683                   0.0015             0.9991                   0.9718                    0.0051
+ Générateur non vu : Cohere    19523    2911        174           2737   0.9971   0.9969   0.9856   0.9837            0.9937                  0.8563                   0.0018             0.9902                   0.8448                    0.0047
+  Sujets non vus (groupe 1)    17127    5307       1148           4159   0.9925   0.9976   0.9895   0.9897            0.9949                  0.8972                   0.0031             0.9914                   0.9068                    0.0096
+  Sujets non vus (groupe 2)    15868    6566       2110           4456   0.9960   0.9971   0.9730   0.9418            0.9869                  0.7076                   0.0036             0.9799                   0.7261                    0.0065
+  Sujets non vus (groupe 3)    11873   10561       5490           5071   0.9972   0.9957   0.9888   0.9856            0.9944                  0.8617                   0.0014             0.9931                   0.9084                    0.0087

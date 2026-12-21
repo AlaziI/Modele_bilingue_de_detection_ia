@@ -1,0 +1,51 @@
+{
+  "seuil": 0.54,
+  "mots_min": 50,
+  "mots_fiable": 200,
+  "stacking": {
+    "coef": {
+      "mnb": 0.7114260351742293,
+      "sgd": 1.1023575757246091,
+      "lgb": 0.5446237376306741,
+      "cat": -0.27948810631861437
+    },
+    "intercept": 4.765933948482053
+  },
+  "colonnes": {
+    "mnb": null,
+    "sgd": null,
+    "lgb": 50000,
+    "cat": 20000
+  },
+  "version": "1.0.0",
+  "date": "2026-10-22",
+  "entrainement": "35 894 essais DAIGT v2 (80 %, stratifié, graine 42)",
+  "combinaison": "stacking (régression logistique sur les logits des 4 modèles)",
+  "seuil_origine": "F1 maximal sur la validation (phase 6)",
+  "test": {
+    "n": 8974,
+    "roc_auc": 0.9995932459940499,
+    "f1": 0.9957044673539519,
+    "fp": 7,
+    "fn": 23
+  },
+  "verification": {
+    "taille_mo": 29.2,
+    "chargement_s": 0.76,
+    "latence_1_texte_ms": 55,
+    "latence_100_textes_s": 0.42,
+    "latence_explication_ms": 10,
+    "ecart_max_par_modele": {
+      "mnb": 0.000262,
+      "sgd": 0.0,
+      "lgb": 0.0,
+      "cat": 0.0
+    },
+    "ecart_max_stacking": 0.0001414347816065531,
+    "decisions_differentes": 0,
+    "test_roc_auc": 0.9995931416044679,
+    "test_f1": 0.9957044673539519,
+    "test_fp": 7,
+    "test_fn": 23
+  }
+}
