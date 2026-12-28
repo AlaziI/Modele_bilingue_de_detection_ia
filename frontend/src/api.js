@@ -70,7 +70,7 @@ export function extraireDocument(fichier, onProgression = () => {}) {
 }
 
 /**
- * Document soumis, rendu avec les sections jugées IA surlignées en jaune (« Inclure les détails » du rapport).
+ * Document soumis, rendu avec les sections jugées IA surlignées en rose (« Inclure les détails » du rapport).
  * `sections` : [{ texte, probabilite }]. Renvoie { blob, nom, trouvees, total, note }.
  */
 export async function surlignerDocument(fichier, sections) {

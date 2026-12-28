@@ -100,7 +100,7 @@ L'interface propose trois onglets : « Analyser un texte » (jauge, avis des 4 m
 « Comparer deux textes » et « Analyse par lot » (textes séparés par `---` ou documents, export CSV). On peut y
 importer ou déposer un document (PDF, Word, OpenDocument, RTF, texte) ; un document long est analysé section par
 section. Le bouton « Rapport PDF », avec la case « Inclure les détails », télécharge aussi le document soumis où les
-sections jugées IA sont surlignées en jaune. Détails : [reports/phase10_interface.md](reports/phase10_interface.md).
+sections jugées IA sont surlignées en rose clair. Détails : [reports/phase10_interface.md](reports/phase10_interface.md).
 
 ## API (FastAPI)
 

@@ -34,7 +34,7 @@ export function BoutonRapport({ source, sections, resultats, langueDocument = nu
     }
   }
 
-  // Document soumis, sections jugées IA surlignées en jaune ; un texte collé est envoyé comme fichier texte.
+  // Document soumis, sections jugées IA surlignées en rose ; un texte collé est envoyé comme fichier texte.
   async function telechargerSurligne() {
     const ia = resultats.map((r, i) => ({ texte: sections[i], probabilite: r.probabilite_ia, label: r.label }))
       .filter((s) => s.probabilite !== null && s.label === "IA")
@@ -68,7 +68,7 @@ export function BoutonRapport({ source, sections, resultats, langueDocument = nu
     <div className="rapport-groupe">
       <div className="rapport-boutons">
         <label className="case-details"
-               title="Télécharge aussi le document soumis, avec le même contenu et dans son format d'origine si possible, où les sections jugées IA sont surlignées en jaune">
+               title="Télécharge aussi le document soumis, avec le même contenu et dans son format d'origine si possible, où les sections jugées IA sont surlignées en rose">
           <input type="checkbox" checked={details} onChange={(e) => setDetails(e.target.checked)} disabled={preparation} />
           Inclure les détails
         </label>

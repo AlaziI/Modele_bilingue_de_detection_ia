@@ -1,4 +1,4 @@
-"""Document d'origine avec les sections jugées IA surlignées en jaune (« Inclure les détails » du rapport).
+"""Document d'origine avec les sections jugées IA surlignées en rose (« Inclure les détails » du rapport).
 
 Le document est rendu dans son format d'origine chaque fois que c'est possible, sans toucher à son contenu :
 - Word (.docx) : seul le surlignage des passages concernés change (le reste de la mise en forme est conservé) ;
@@ -42,6 +42,10 @@ TYPES_MIME = {
     ".odt": "application/vnd.oasis.opendocument.text",
     ".rtf": "application/rtf",
 }
+# Rose clair des sections surlignées (#FFC7CE), le même dans tous les formats ; en PDF, appliqué en mode
+# « produit » (Multiply) : le texte noir reste noir et lisible
+ROSE_WORD = "FFC7CE"
+ROSE_PDF = "1 0.78 0.808"
 FORMATS = {".pdf", ".docx", ".doc", ".odt", ".rtf", ".txt", ".md"}
 
 
@@ -195,14 +199,23 @@ def _decoupable(r) -> bool:
 
 def _surligner_run(r, morceaux: list[tuple[int, int]], longueur: int) -> None:
     """Surligne les plages `morceaux` (positions dans le texte du run) en coupant le run si nécessaire."""
-    from docx.enum.text import WD_COLOR_INDEX
+    from docx.oxml import OxmlElement
+    from docx.oxml.ns import qn
     from docx.text.run import Run
 
-    def jaune(element):
-        Run(element, None).font.highlight_color = WD_COLOR_INDEX.YELLOW
+    def rose(element):
+        """Fond rose clair (trame du caractère) : la palette de surlignage de Word n'a pas de rose clair."""
+        rpr = element.get_or_add_rPr()
+        for ancien in rpr.findall(qn("w:shd")) + rpr.findall(qn("w:highlight")):   # sinon il masquerait le rose
+            rpr.remove(ancien)
+        shd = OxmlElement("w:shd")
+        for nom, valeur in (("w:val", "clear"), ("w:color", "auto"), ("w:fill", ROSE_WORD)):
+            shd.set(qn(nom), valeur)
+        rpr.insert_element_before(shd, *(f"w:{t}" for t in (
+            "fitText", "vertAlign", "rtl", "cs", "em", "lang", "eastAsianLayout", "specVanish", "oMath")))
 
     if morceaux == [(0, longueur)] or not _decoupable(r):
-        jaune(r)
+        rose(r)
         return
     texte = Run(r, None).text
     bornes, pos = [], 0
@@ -217,7 +230,7 @@ def _surligner_run(r, morceaux: list[tuple[int, int]], longueur: int) -> None:
         copie = deepcopy(r)
         Run(copie, None).text = texte[a:b]
         if surligne:
-            jaune(copie)
+            rose(copie)
         r.addprevious(copie)
     r.getparent().remove(r)
 
@@ -325,7 +338,7 @@ def _vers_pdf(page, x: float, y: float) -> tuple[float, float]:
 
 
 def _annotation(writer, quads: list[tuple[float, float, float, float]], commentaire: str):
-    """Annotation /Highlight jaune, avec son apparence (affichée à l'identique par tous les lecteurs)."""
+    """Annotation /Highlight rose, avec son apparence (affichée à l'identique par tous les lecteurs)."""
     from pypdf.generic import (ArrayObject, DecodedStreamObject, DictionaryObject, FloatObject, NameObject,
                                NumberObject, TextStringObject)
 
@@ -339,7 +352,7 @@ def _annotation(writer, quads: list[tuple[float, float, float, float]], commenta
         points += [a, d, c, d, a, b, c, b]
 
     apparence = DecodedStreamObject()
-    apparence.set_data(("q /GS0 gs 1 1 0 rg " + " ".join(
+    apparence.set_data((f"q /GS0 gs {ROSE_PDF} rg " + " ".join(
         f"{a:.2f} {b:.2f} {c - a:.2f} {d - b:.2f} re" for a, b, c, d in quads) + " f Q").encode())
     apparence.update({
         NameObject("/Type"): NameObject("/XObject"),
@@ -354,7 +367,7 @@ def _annotation(writer, quads: list[tuple[float, float, float, float]], commenta
         NameObject("/Subtype"): NameObject("/Highlight"),
         NameObject("/Rect"): rect,
         NameObject("/QuadPoints"): ArrayObject([FloatObject(round(v, 2)) for v in points]),
-        NameObject("/C"): ArrayObject([FloatObject(1), FloatObject(1), FloatObject(0)]),
+        NameObject("/C"): ArrayObject([FloatObject(float(v)) for v in ROSE_PDF.split()]),
         NameObject("/F"): NumberObject(4),   # imprimable
         NameObject("/T"): TextStringObject("Détecteur de textes générés par IA"),
         NameObject("/Contents"): TextStringObject(commentaire),

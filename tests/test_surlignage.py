@@ -1,5 +1,5 @@
 """Document surligné (« Inclure les détails » du rapport) : les sections jugées IA sont retrouvées dans le
-document d'origine et surlignées en jaune, sans rien changer d'autre. Ces tests n'ont pas besoin des modèles."""
+document d'origine et surlignées en rose, sans rien changer d'autre. Ces tests n'ont pas besoin des modèles."""
 import io
 import json
 import shutil
@@ -67,17 +67,24 @@ def _docx(paragraphes, gras_au_milieu=False):
     return tampon.getvalue()
 
 
+def _rose(run):
+    """Fond rose clair (#FFC7CE) posé par le surlignage."""
+    from docx.oxml.ns import qn
+
+    shd = run._r.rPr.find(qn("w:shd")) if run._r.rPr is not None else None
+    return shd is not None and (shd.get(qn("w:fill")) or "").upper() == "FFC7CE"
+
+
 def _runs(contenu):
     """[(texte du paragraphe surligné, texte non surligné, runs en gras)] par paragraphe."""
     import docx
-    from docx.enum.text import WD_COLOR_INDEX
 
     d = docx.Document(io.BytesIO(contenu))
     res = []
     for p in d.paragraphs:
-        jaune = "".join(r.text for r in p.runs if r.font.highlight_color == WD_COLOR_INDEX.YELLOW)
-        autre = "".join(r.text for r in p.runs if r.font.highlight_color != WD_COLOR_INDEX.YELLOW)
-        res.append((jaune, autre, "".join(r.text for r in p.runs if r.bold)))
+        rose = "".join(r.text for r in p.runs if _rose(r))
+        autre = "".join(r.text for r in p.runs if not _rose(r))
+        res.append((rose, autre, "".join(r.text for r in p.runs if r.bold)))
     return res
 
 
@@ -98,11 +105,11 @@ def test_docx_seules_les_sections_ia_sont_surlignees():
 
 
 def test_docx_section_en_milieu_de_paragraphe():
-    """Section qui commence au milieu d'un paragraphe : le run est coupé, seule la partie concernée est jaune."""
+    """Section qui commence au milieu d'un paragraphe : le run est coupé, seule la partie concernée est rose."""
     long_par = PARAGRAPHES[0] + " " + PARAGRAPHES[1]
     res = surligner_document("a.docx", _docx([long_par, PARAGRAPHES[2]]), [Section(PARAGRAPHES[1])])
-    jaune, autre, _ = _runs(res.contenu)[0]
-    assert jaune.strip() == PARAGRAPHES[1] and autre.strip() == PARAGRAPHES[0]
+    rose, autre, _ = _runs(res.contenu)[0]
+    assert rose.strip() == PARAGRAPHES[1] and autre.strip() == PARAGRAPHES[0]
 
 
 def test_docx_sans_section_inchange():
@@ -123,10 +130,10 @@ def test_docx_avec_le_vrai_pipeline_d_extraction():
     choisies = [doc["sections"][1], doc["sections"][3]]
     res = surligner_document("long.docx", contenu, [Section(s) for s in choisies])
     assert res.trouvees == 2
-    jaune = " ".join(j for j, _, _ in _runs(res.contenu) if j)
+    rose = " ".join(j for j, _, _ in _runs(res.contenu) if j)
     for s in choisies:
-        assert s.split()[0] in jaune and all(m in jaune for m in s.split()[:20])
-    assert [f for f, _, _ in mots(jaune)] == [f for f, _, _ in mots(choisies[0] + " " + choisies[1])]
+        assert s.split()[0] in rose and all(m in rose for m in s.split()[:20])
+    assert [f for f, _, _ in mots(rose)] == [f for f, _, _ in mots(choisies[0] + " " + choisies[1])]
 
 
 # ---------- Texte ----------
@@ -172,6 +179,8 @@ def test_pdf_annotations_de_surlignage():
     a = annots[0]
     assert len(a["/QuadPoints"]) == 6 * 8   # un rectangle par ligne surlignée
     assert "87 %" in a["/Contents"] and "/N" in a["/AP"]
+    assert [round(float(v), 2) for v in a["/C"]] == [1.0, 0.78, 0.81]   # rose clair
+    assert b"1 0.78 0.808 rg" in a["/AP"]["/N"].get_object().get_data()
     # les rectangles sont dans la page, sur les lignes 10 à 15 (la ligne i est à 0,95 − 0,03 i de la hauteur)
     hauteur = float(apres.pages[0].mediabox.height)
     ys = sorted({round(float(v), 1) for v in a["/QuadPoints"][1::2]}, reverse=True)
@@ -199,8 +208,8 @@ def test_ancien_format_rendu_dans_son_format(tmp_path, ext, filtre):
     original = _convertir(source, filtre, tmp_path)
     res = surligner_document(f"memoire{ext}", original.read_bytes(), [Section(PARAGRAPHES[1])])
     assert res.extension == ext and res.trouvees == 1 and res.note == ""
-    if ext == ".odt":   # surlignage OpenDocument : style de caractères à fond jaune
-        assert _texte_jaune_odt(res.contenu) == PARAGRAPHES[1]
+    if ext == ".odt":   # surlignage OpenDocument : style de caractères à fond rose
+        assert _texte_rose_odt(res.contenu) == PARAGRAPHES[1]
         return
     # .doc et .rtf relus par LibreOffice : même texte, seul le paragraphe 1 est surligné
     (tmp_path / "retour").mkdir()
@@ -212,7 +221,7 @@ def test_ancien_format_rendu_dans_son_format(tmp_path, ext, filtre):
     assert [j for j, _, _ in runs] == ["", PARAGRAPHES[1], "", ""]
 
 
-def _texte_jaune_odt(contenu):
+def _texte_rose_odt(contenu):
     import zipfile
 
     from lxml import etree
@@ -222,11 +231,11 @@ def _texte_jaune_odt(contenu):
           "text": "urn:oasis:names:tc:opendocument:xmlns:text:1.0"}
     with zipfile.ZipFile(io.BytesIO(contenu)) as z:
         arbre = etree.fromstring(z.read("content.xml"))
-    jaunes = {s.get(f"{{{ns['style']}}}name") for s in arbre.iterfind(".//style:style", ns)
-              if any(p.get(f"{{{ns['fo']}}}background-color", "").lower() == "#ffff00"
+    roses = {s.get(f"{{{ns['style']}}}name") for s in arbre.iterfind(".//style:style", ns)
+              if any(p.get(f"{{{ns['fo']}}}background-color", "").lower() == "#ffc7ce"
                      for p in s.iterfind("style:text-properties", ns))}
     return "".join("".join(s.itertext()) for s in arbre.iterfind(".//text:span", ns)
-                   if s.get(f"{{{ns['text']}}}style-name") in jaunes)
+                   if s.get(f"{{{ns['text']}}}style-name") in roses)
 
 
 # ---------- Erreurs ----------

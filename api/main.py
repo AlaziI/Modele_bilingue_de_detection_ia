@@ -206,13 +206,13 @@ def extraire(fichier: UploadFile = File(description="Fichier .pdf, .docx, .doc, 
 SECTIONS = TypeAdapter(list[SectionASurligner])
 
 
-@router.post("/surligner", summary="Document d'origine avec les sections jugées IA surlignées en jaune",
+@router.post("/surligner", summary="Document d'origine avec les sections jugées IA surlignées en rose",
              response_class=Response,
              responses={200: {"description": "Le document surligné, dans son format d'origine si possible",
                               "content": {m: {} for m in TYPES_MIME.values()}}})
 def surligner(fichier: UploadFile = File(description="Le document soumis (.pdf, .docx, .doc, .odt, .rtf, .txt ou .md)"),
               sections: str = Form(description="JSON : liste de {texte, probabilite} des sections jugées IA")):
-    """Rend le document soumis, avec le même contenu, où les sections jugées IA sont surlignées en jaune.
+    """Rend le document soumis, avec le même contenu, où les sections jugées IA sont surlignées en rose.
 
     En-têtes de la réponse : `X-Sections-Trouvees` / `X-Sections-Total` (sections retrouvées dans le document)
     et `X-Note-Format` quand le format rendu diffère de celui d'origine (texte brut → Word).
