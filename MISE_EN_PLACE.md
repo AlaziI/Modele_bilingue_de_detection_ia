@@ -14,6 +14,7 @@ Pour la présentation du projet, la méthode et les résultats, voir le [README]
 ## Sommaire
 
 - [Vue d'ensemble : comment le projet fonctionne](#vue-densemble--comment-le-projet-fonctionne)
+- [Installation automatique en une commande (installer.sh)](#installation-automatique-en-une-commande-installersh)
 - [Partie A : installation locale](#partie-a--installation-locale)
   - A.1 Configuration matérielle
   - A.2 Logiciels système
@@ -77,6 +78,52 @@ Les modèles chargés par l'API sont :
 | `models/detecteur_fr.joblib` (7 Mo) | français | non : sans lui, l'API reste anglaise |
 
 La langue de chaque texte est reconnue automatiquement et le bon détecteur est choisi.
+
+---
+
+## Installation automatique en une commande (installer.sh)
+
+Le script `installer.sh` exécute à votre place toutes les étapes de la partie A (A.2 à A.5), dans l'ordre, sur
+Ubuntu 24.04 ou plus récent (ou Debian 12 ou plus récent). Après le clone :
+
+```bash
+cd Modele_bilingue_de_detection_ia
+```
+
+```bash
+./installer.sh
+```
+
+```bash
+./lancer.sh
+```
+
+Ce que fait `installer.sh`, en 7 étapes affichées à l'écran :
+
+| Étape | Action | Section du guide |
+|---|---|---|
+| 1 | installe les paquets système qui manquent (`git`, `git-lfs`, `python3`, `python3-venv`, `nodejs`, `npm`, `curl`, `poppler-utils`, `libreoffice-writer-nogui`...) ; votre mot de passe est demandé par `sudo` seulement s'il manque quelque chose | A.2 |
+| 2 | vérifie Python (3.12 ou plus récent) et Node.js (18 ou plus récent), ainsi que les outils de lecture des documents | A.2 |
+| 3 | télécharge les deux grands modèles Git LFS s'ils ne sont que des pointeurs, et vérifie la présence des modèles de l'API | A.3 |
+| 4 | crée l'environnement Python `.venv`, installe `requirements.txt` et vérifie que le modèle anglais se charge | A.4 |
+| 5 | installe les dépendances de l'interface (`npm ci`) et la compile dans `frontend/dist/` | A.7 |
+| 6 | déclare le noyau Jupyter, si l'option `--jupyter` est donnée | A.8 |
+| 7 | lance les tests automatiques | A.5 |
+
+Options :
+
+| Option | Effet |
+|---|---|
+| `--avec-ocr` | ajoute la lecture des PDF scannés (paquets `tesseract-ocr`, `tesseract-ocr-fra` et bibliothèques Python de l'OCR) |
+| `--jupyter` | déclare le noyau « Python (detectia) » pour les notebooks |
+| `--sans-systeme` | n'installe aucun paquet système (pas de `sudo`) : signale seulement ce qui manque |
+| `--sans-tests` | saute les tests finaux (gagne environ une minute) |
+| `--aide` | affiche l'aide |
+
+Le script peut être relancé autant de fois que nécessaire : ce qui est déjà en place est conservé (un
+environnement `.venv` trop ancien ou cassé est recréé). En cas d'échec, il indique l'étape concernée ; la
+section [Dépannage](#dépannage) donne la solution des problèmes courants. Pour comprendre chaque étape ou faire
+l'installation à la main, suivre la partie A ci-dessous.
 
 ---
 
